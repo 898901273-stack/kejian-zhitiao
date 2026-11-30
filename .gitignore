@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-preview
+dist-pages
+dist-pages-single
+.wrangler
+.beacon
+.dev.vars
+*.local
+shot-*.png
+
